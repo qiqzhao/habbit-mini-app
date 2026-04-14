@@ -1,0 +1,320 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5fa;
+}
+
+.header {
+  padding: 60px 32px 16px;
+  background: #fff;
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1a1a2e;
+  letter-spacing: -0.02em;
+}
+
+.feedbackBtn {
+  padding: 12px 20px;
+  background: #f0effe;
+  border-radius: 40px;
+  margin-bottom: 4px;
+  transition: transform 0.15s ease;
+
+  &:active {
+    transform: scale(0.95);
+  }
+}
+
+.feedbackBtnText {
+  font-size: 24px;
+  color: #6c63ff;
+  font-weight: 600;
+}
+
+.scroll {
+  flex: 1;
+  overflow-x: hidden;
+}
+
+.scrollInner {
+  padding: 24px 32px 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.overviewCard {
+  background: #fff;
+  border-radius: 24px;
+  padding: 32px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.overviewLeft {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.overviewTitle {
+  font-size: 34px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.overviewSub {
+  font-size: 24px;
+  color: #6b7280;
+}
+
+.numbersRow {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px 32px;
+  display: flex;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+.numberItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 8px;
+}
+
+.numberValue {
+  font-size: 48px;
+  font-weight: 800;
+  color: #6c63ff;
+}
+
+.numberLabel {
+  font-size: 22px;
+  color: #6b7280;
+}
+
+.sectionTitle {
+  font-size: 28px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.card {
+  background: #fff;
+  border-radius: 20px;
+  padding: 28px 28px 20px;
+  margin-bottom: 28px;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.05);
+}
+
+// 本周
+.summaryRow {
+  display: flex;
+  margin-bottom: 20px;
+}
+
+.summaryItem {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.summaryValue {
+  font-size: 44px;
+  font-weight: 800;
+}
+
+.summaryUnit {
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.summaryLabel {
+  font-size: 22px;
+  color: #9ca3af;
+}
+
+.bestDayTip {
+  font-size: 24px;
+  color: #6b7280;
+  background: #f5f5fa;
+  border-radius: 12px;
+  padding: 12px 20px;
+  display: block;
+  margin-bottom: 4px;
+}
+
+// 本月
+.monthGrid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr;
+  gap: 0;
+  margin-bottom: 24px;
+}
+
+.monthItem {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+}
+
+.monthValue {
+  font-size: 40px;
+  font-weight: 800;
+}
+
+.monthLabel {
+  font-size: 20px;
+  color: #9ca3af;
+}
+
+.monthProgress {
+  border-top: 1px solid #f0f0f5;
+  padding-top: 20px;
+}
+
+.monthProgressInfo {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 12px;
+}
+
+.monthProgressLabel {
+  font-size: 24px;
+  color: #6b7280;
+  font-weight: 600;
+}
+
+.monthProgressText {
+  font-size: 24px;
+  color: #9ca3af;
+}
+
+.progressBarWrap {
+  height: 10px;
+  background: #ebebf0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  background: linear-gradient(90deg, #6c63ff, #a78bfa);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.empty {
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.emptyText {
+  font-size: 28px;
+  color: #c4c4c4;
+}
+
+.habitStatCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px 28px;
+  margin-bottom: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 12px rgba(0,0,0,0.04);
+  transition: transform 0.15s ease;
+
+  &:active {
+    transform: scale(0.98);
+  }
+}
+
+.archivedCard {
+  opacity: 0.6;
+}
+
+.habitStatLeft {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  flex: 1;
+}
+
+.habitIcon {
+  width: 72px;
+  height: 72px;
+  border-radius: 16px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.habitEmoji {
+  font-size: 36px;
+}
+
+.habitStatInfo {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.habitStatName {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.archivedName {
+  color: #9ca3af;
+  text-decoration: line-through;
+}
+
+.habitStatSub {
+  font-size: 22px;
+  color: #9ca3af;
+}
+
+.habitStatRight {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 4px;
+}
+
+.habitStatRate {
+  font-size: 36px;
+  font-weight: 800;
+}
+
+.habitStatStreak {
+  font-size: 22px;
+  color: #ffa726;
+}
+
+.bottomSpace {
+  height: 60px;
+}

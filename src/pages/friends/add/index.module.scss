@@ -1,0 +1,115 @@
+.page {
+  height: 100vh;
+  background: #f5f5fa;
+  display: flex;
+  flex-direction: column;
+}
+
+.topBar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 16px 24px 16px;
+  background: #f5f5fa;
+}
+
+.backBtn {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.backIcon { font-size: 48px; color: #1a1a2e; font-weight: 300; margin-top: -4px; }
+
+.pageTitle { font-size: 32px; font-weight: 700; color: #1a1a2e; }
+
+.content {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+.myCodeCard {
+  margin: 0 32px 28px;
+  background: linear-gradient(135deg, #6c63ff, #a78bfa);
+  border-radius: 24px;
+  padding: 36px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+}
+
+.myCodeLabel { font-size: 24px; color: rgba(255,255,255,0.8); }
+
+.myCodeValue {
+  font-size: 22px;
+  color: #fff;
+  font-weight: 600;
+  word-break: break-all;
+  text-align: center;
+  background: rgba(255,255,255,0.15);
+  border-radius: 12px;
+  padding: 12px 24px;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.copyBtn {
+  background: rgba(255,255,255,0.25);
+  border-radius: 40px;
+  padding: 16px 48px;
+  &:active { background: rgba(255,255,255,0.35); }
+}
+
+.copyBtnText { font-size: 26px; color: #fff; font-weight: 700; }
+
+.myCodeTip { font-size: 22px; color: rgba(255,255,255,0.65); text-align: center; }
+
+.inputSection {
+  margin: 0 32px;
+}
+
+.inputLabel {
+  font-size: 26px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.05em;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.input {
+  background: #fff;
+  border-radius: 12px;
+  padding: 0 28px;
+  height: 88px;
+  line-height: 88px;
+  font-size: 28px;
+  color: #1a1a2e;
+  width: 100%;
+  box-sizing: border-box;
+  margin-bottom: 24px;
+}
+
+.addBtn {
+  background: #6c63ff;
+  border-radius: 56px;
+  height: 96px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 8px 24px rgba(108, 99, 255, 0.3);
+  &:active { transform: scale(0.97); }
+}
+
+.addBtnDisabled { background: #c4c4c4; box-shadow: none; }
+
+.addBtnText { font-size: 30px; font-weight: 700; color: #fff; }

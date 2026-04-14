@@ -1,0 +1,36 @@
+// 全局颜色变量
+:root {
+  --color-primary: #6c63ff;
+  --color-primary-light: #ede9ff;
+  --color-success: #4caf7d;
+  --color-success-light: #e8f7f0;
+  --color-danger: #ff5252;
+  --color-warning: #ffa726;
+  --color-text-primary: #1a1a2e;
+  --color-text-secondary: #6b7280;
+  --color-text-placeholder: #c4c4c4;
+  --color-bg: #f5f5fa;
+  --color-card: #ffffff;
+  --color-border: #ebebf0;
+  --radius-sm: 8px;
+  --radius-md: 16px;
+  --radius-lg: 24px;
+}
+
+page {
+  background-color: var(--color-bg);
+  font-family: -apple-system, 'PingFang SC', 'Helvetica Neue', sans-serif;
+  color: var(--color-text-primary);
+}
+
+.safe-bottom {
+  padding-bottom: env(safe-area-inset-bottom);
+}
+
+// 通用卡片
+.card {
+  background: var(--color-card);
+  border-radius: var(--radius-md);
+  padding: 28px 32px;
+  margin: 0 0 20px;
+}

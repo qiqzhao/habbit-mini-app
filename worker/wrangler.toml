@@ -1,0 +1,14 @@
+name = "habbit-api"
+main = "src/index.ts"
+compatibility_date = "2024-01-01"
+compatibility_flags = ["nodejs_compat"]
+
+[[d1_databases]]
+binding = "DB"
+database_name = "habbit"
+database_id = "9cfd9c9f-eaa1-48fe-a31e-838c192751ef"
+
+[vars]
+WX_APPID = "wxc039313f384318d5"
+WX_SECRET = "62e861f52c6cc7f8acbdd40b3ae2f08c"
+JWT_SECRET = "habbit_jwt_wxc039313f384318d5_9k2mXpQrLvTnYsZw"

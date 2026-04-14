@@ -1,0 +1,149 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+  background: #f5f5fa;
+}
+
+.topBar {
+  padding: 16px 24px 16px;
+}
+
+.backBtn {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.08);
+}
+
+.backIcon { font-size: 48px; color: #1a1a2e; font-weight: 300; margin-top: -4px; }
+
+.loading {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.scroll { flex: 1; overflow-x: hidden; }
+
+.scrollInner {
+  padding: 0 32px;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.profileHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+  padding: 16px 0 32px;
+}
+
+.bigAvatar {
+  width: 140px;
+  height: 140px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.12);
+}
+
+.profileName {
+  font-size: 40px;
+  font-weight: 800;
+  color: #1a1a2e;
+}
+
+.progressBar {
+  width: 200px;
+  height: 8px;
+  background: #ebebf0;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+.progressFill {
+  height: 100%;
+  background: linear-gradient(90deg, #6c63ff, #a78bfa);
+  border-radius: 8px;
+  transition: width 0.5s ease;
+}
+
+.progressLabel { font-size: 24px; color: #6b7280; }
+
+.sectionTitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.emptyCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 40px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 16px;
+}
+
+.emptyText { font-size: 26px; color: #c4c4c4; }
+
+.habitCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 24px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+}
+
+.habitCardDone { border-left: 4px solid #4caf7d; }
+
+.habitLeft { display: flex; align-items: center; gap: 16px; }
+
+.habitIcon {
+  width: 64px;
+  height: 64px;
+  border-radius: 14px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+}
+
+.habitEmoji { font-size: 30px; }
+
+.habitName {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a2e;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.habitStatus { font-size: 22px; color: #c4c4c4; }
+.statusDone { color: #4caf7d; font-weight: 600; }
+
+.encourageBtn {
+  padding: 12px 20px;
+  border-radius: 24px;
+  border: 2px solid #e0e0e0;
+  background: #fff;
+  &:active { transform: scale(0.95); }
+}
+
+.encourageBtnText { font-size: 22px; color: #9ca3af; font-weight: 600; }
+
+.bottomSpace { height: 60px; }

@@ -1,0 +1,31 @@
+.wrap {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  svg {
+    position: absolute;
+    top: 0;
+    left: 0;
+  }
+}
+
+.center {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+  z-index: 1;
+}
+
+.pct {
+  font-size: 32px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.label {
+  font-size: 20px;
+  color: #6b7280;
+}

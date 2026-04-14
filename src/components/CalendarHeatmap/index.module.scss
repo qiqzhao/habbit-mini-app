@@ -1,0 +1,59 @@
+.wrap {
+  width: 100%;
+}
+
+.header {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  margin-bottom: 12px;
+}
+
+.weekLabel {
+  text-align: center;
+  font-size: 22px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(7, 1fr);
+  gap: 8px;
+}
+
+.dayCell {
+  aspect-ratio: 1;
+  border-radius: 8px;
+  border: 2px solid transparent;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f5f5fa;
+}
+
+.dayNum {
+  font-size: 22px;
+  color: #6b7280;
+}
+
+.checked {
+  .dayNum {
+    color: #fff;
+    font-weight: 600;
+  }
+}
+
+.today {
+  border-color: #6c63ff !important;
+
+  .dayNum {
+    color: #6c63ff;
+    font-weight: 700;
+  }
+}
+
+.checked.today {
+  .dayNum {
+    color: #fff;
+  }
+}

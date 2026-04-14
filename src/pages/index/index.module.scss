@@ -1,0 +1,158 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5fa;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 32px 24px;
+  background: #fff;
+}
+
+.dateText {
+  font-size: 24px;
+  color: #6b7280;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.titleText {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1a1a2e;
+  letter-spacing: -0.02em;
+}
+
+.addBtn {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #6c63ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(108, 99, 255, 0.35);
+  transition: transform 0.15s ease;
+
+  &:active {
+    transform: scale(0.92);
+  }
+}
+
+.addIcon {
+  font-size: 44px;
+  color: #fff;
+  font-weight: 300;
+  line-height: 1;
+  margin-top: -2px;
+}
+
+.progressCard {
+  background: #fff;
+  margin: 20px 32px;
+  border-radius: 20px;
+  padding: 28px 32px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.05);
+}
+
+.progressInfo {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 16px;
+}
+
+.progressTitle {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.progressCount {
+  font-size: 26px;
+  color: #6c63ff;
+  font-weight: 700;
+}
+
+.progressBarWrap {
+  height: 10px;
+  background: #ebebf0;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.progressBar {
+  height: 100%;
+  background: linear-gradient(90deg, #6c63ff, #a78bfa);
+  border-radius: 10px;
+  transition: width 0.5s ease;
+}
+
+.allDone {
+  font-size: 26px;
+  color: #4caf7d;
+  margin-top: 12px;
+  text-align: center;
+  display: block;
+  font-weight: 600;
+}
+
+.list {
+  flex: 1;
+  overflow: hidden;
+}
+
+.listInner {
+  padding: 12px 32px 0;
+}
+
+.bottomSpace {
+  height: 40px;
+}
+
+.empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 120px 40px;
+  gap: 16px;
+}
+
+.emptyIcon {
+  font-size: 96px;
+  margin-bottom: 8px;
+}
+
+.emptyTitle {
+  font-size: 36px;
+  font-weight: 700;
+  color: #1a1a2e;
+}
+
+.emptyDesc {
+  font-size: 28px;
+  color: #6b7280;
+}
+
+.emptyBtn {
+  margin-top: 24px;
+  background: #6c63ff;
+  border-radius: 48px;
+  padding: 24px 64px;
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.3);
+  transition: transform 0.15s ease;
+
+  &:active {
+    transform: scale(0.96);
+  }
+}
+
+.emptyBtnText {
+  font-size: 30px;
+  font-weight: 700;
+  color: #fff;
+}

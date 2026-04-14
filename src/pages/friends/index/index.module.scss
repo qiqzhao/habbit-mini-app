@@ -1,0 +1,176 @@
+.page {
+  display: flex;
+  flex-direction: column;
+  height: 100vh;
+  background: #f5f5fa;
+}
+
+.header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 60px 32px 24px;
+  background: #fff;
+}
+
+.title {
+  font-size: 44px;
+  font-weight: 800;
+  color: #1a1a2e;
+  letter-spacing: -0.02em;
+}
+
+.addBtn {
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  background: #6c63ff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  box-shadow: 0 4px 16px rgba(108, 99, 255, 0.35);
+  &:active { transform: scale(0.92); }
+}
+
+.addIcon {
+  font-size: 44px;
+  color: #fff;
+  font-weight: 300;
+  line-height: 1;
+  margin-top: -2px;
+}
+
+.scroll { flex: 1; overflow-x: hidden; }
+
+.scrollInner {
+  padding: 24px 32px 0;
+  box-sizing: border-box;
+  width: 100%;
+}
+
+.section { margin-bottom: 32px; }
+
+.sectionTitle {
+  font-size: 26px;
+  font-weight: 700;
+  color: #6b7280;
+  letter-spacing: 0.05em;
+  margin-bottom: 16px;
+  display: block;
+}
+
+.avatar {
+  width: 80px;
+  height: 80px;
+  border-radius: 50%;
+  background: #e0e0e0;
+  flex-shrink: 0;
+}
+
+// 好友请求
+.requestCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+.requestName {
+  flex: 1;
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a2e;
+}
+
+.requestActions { display: flex; gap: 12px; }
+
+.requestBtn {
+  padding: 12px 24px;
+  border-radius: 32px;
+}
+
+.acceptBtn { background: #6c63ff; }
+.acceptText { font-size: 24px; color: #fff; font-weight: 600; }
+.declineBtn { background: #f5f5fa; }
+.declineText { font-size: 24px; color: #9ca3af; font-weight: 600; }
+
+// 好友列表
+.friendCard {
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px 24px;
+  margin-bottom: 12px;
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.04);
+  &:active { transform: scale(0.98); }
+}
+
+.friendInfo { flex: 1; }
+
+.friendName {
+  font-size: 28px;
+  font-weight: 600;
+  color: #1a1a2e;
+  display: block;
+  margin-bottom: 4px;
+}
+
+.friendSub { font-size: 22px; color: #9ca3af; }
+
+.friendMore { padding: 8px 12px; }
+.friendMoreDot { font-size: 28px; color: #c4c4c4; letter-spacing: 2px; }
+
+// 空状态
+.empty {
+  padding: 48px 32px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  background: #fff;
+  border-radius: 20px;
+}
+
+.emptyIcon { font-size: 72px; }
+.emptyText { font-size: 26px; color: #9ca3af; text-align: center; }
+
+.inviteBtn {
+  margin-top: 8px;
+  background: #6c63ff;
+  border-radius: 40px;
+  padding: 20px 56px;
+}
+
+.inviteBtnText { font-size: 28px; font-weight: 700; color: #fff; }
+
+// 登录提示
+.loginTip {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+}
+
+.loginIcon { font-size: 96px; }
+
+.loginTitle { font-size: 32px; font-weight: 700; color: #1a1a2e; }
+
+.loginBtn {
+  margin-top: 8px;
+  background: #6c63ff;
+  border-radius: 40px;
+  padding: 24px 64px;
+  box-shadow: 0 6px 20px rgba(108, 99, 255, 0.3);
+}
+
+.loginBtnText { font-size: 30px; font-weight: 700; color: #fff; }
+
+.bottomSpace { height: 60px; }
